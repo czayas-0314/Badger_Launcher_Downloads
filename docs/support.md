@@ -1,12 +1,12 @@
 # Support and feedback
 
-[Report a bug](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=feature_request.yml) · [Search existing issues](https://github.com/czayas-0314/Badger-Downloads/issues)
+[Report a bug](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=feature_request.yml) · [Search existing issues](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues)
 
 Badger Downloads is the public home for installers, release notes, and feedback for Badger Hub, Meerkat Envelope, and Cappy Comm. Application source is maintained in private repositories. Downloading and using the apps does not require a GitHub account. Submitting an issue or adding a reaction requires a GitHub account.
 
 ## Before reporting
 
-Read the [Hub installation and user guide](https://github.com/czayas-0314/Badger-Downloads/blob/main/docs/badger-hub.md), check the release notes for your app and platform, and search for an existing report. Add a reaction to an existing request if it matches your need. If you have new reproduction details, add them to the existing report after removing private information.
+Read the [Hub installation and user guide](https://github.com/czayas-0314/Badger_Launcher_Downloads/blob/main/docs/badger-hub.md), check the release notes for your app and platform, and search for an existing report. Add a reaction to an existing request if it matches your need. If you have new reproduction details, add them to the existing report after removing private information.
 
 Use the bug form for errors, failed installations or updates, and unexpected behavior. Include the affected app version, operating system and version, processor type, steps to reproduce, expected behavior, and actual behavior. Include Hub's version when the problem involves Hub. Use fictional sample data.
 

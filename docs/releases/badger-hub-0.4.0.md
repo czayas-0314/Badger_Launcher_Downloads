@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/czayas-0314/Badger-Downloads/main/docs/images/badger-hub-icon.png" alt="Badger Hub honey badger icon" width="80" height="80">
+  <img src="https://raw.githubusercontent.com/czayas-0314/Badger_Launcher_Downloads/main/docs/images/badger-hub-icon.png" alt="Badger Hub honey badger icon" width="80" height="80">
 </p>
 
 <h2 align="center">Your apps, together in one place.</h2>
@@ -14,19 +14,19 @@ Choose the installer for your computer. These links download the file directly.
 
 | Your computer | Download 0.4.0 |
 | --- | --- |
-| **Mac with Apple silicon — M-series chip** | **[Download for Mac · DMG](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-macos-aarch64.dmg)** |
-| **Windows with Intel or AMD** | **[Download for Windows · x64 EXE](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-windows-x86_64-setup.exe)** |
-| **Windows on ARM — including Snapdragon** | **[Download for Windows on ARM · ARM64 EXE](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-windows-aarch64-setup.exe)** |
+| **Mac with Apple silicon — M-series chip** | **[Download for Mac · DMG](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-macos-aarch64.dmg)** |
+| **Windows with Intel or AMD** | **[Download for Windows · x64 EXE](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-windows-x86_64-setup.exe)** |
+| **Windows on ARM — including Snapdragon** | **[Download for Windows on ARM · ARM64 EXE](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-windows-aarch64-setup.exe)** |
 
 On Mac, check **Apple menu → About This Mac** for your chip. On Windows, check **Settings → System → About → System type**.
 
-**Intel Mac:** This release has no Intel Mac package. [Earlier Hub betas](https://github.com/czayas-0314/Badger-Downloads/releases?q=badger-hub) include Intel-compatible downloads, with different features and signing status. Windows 11 is the current testing target. Each app in Hub has its own operating-system and processor requirements.
+**Intel Mac:** This release has no Intel Mac package. [Earlier Hub betas](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases?q=badger-hub) include Intel-compatible downloads, with different features and signing status. Windows 11 is the current testing target. Each app in Hub has its own operating-system and processor requirements.
 
-[Full installation & user guide](https://github.com/czayas-0314/Badger-Downloads/blob/main/docs/badger-hub.md) · [All Hub releases](https://github.com/czayas-0314/Badger-Downloads/releases?q=badger-hub) · [Help & feedback](https://github.com/czayas-0314/Badger-Downloads/issues)
+[Full installation & user guide](https://github.com/czayas-0314/Badger_Launcher_Downloads/blob/main/docs/badger-hub.md) · [All Hub releases](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases?q=badger-hub) · [Help & feedback](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues)
 
 ## A look inside Hub
 
-![Badger Hub 0.4.0 on Mac: compact blue app cards, sidebar navigation, search, category filters, and grid or list controls](https://raw.githubusercontent.com/czayas-0314/Badger-Downloads/main/docs/images/hub-0.4.0-library-macos.png)
+![Badger Hub 0.4.0 on Mac: compact blue app cards, sidebar navigation, search, category filters, and grid or list controls](https://raw.githubusercontent.com/czayas-0314/Badger_Launcher_Downloads/main/docs/images/hub-0.4.0-library-macos.png)
 
 *A real screenshot of the installed Mac app. Catalog contents and app versions can change. Windows shares the interface, with platform-specific controls and management actions.*
 
@@ -44,13 +44,13 @@ Search, category filtering, sorting, grid and list views, and in-Hub updates rem
 
 ### Check an app before installing
 
-![Hub 0.4.0 app details on Mac showing Meerkat Envelope, its release requirements, and a screenshot with fictional addresses](https://raw.githubusercontent.com/czayas-0314/Badger-Downloads/main/docs/images/hub-0.4.0-details-macos.png)
+![Hub 0.4.0 app details on Mac showing Meerkat Envelope, its release requirements, and a screenshot with fictional addresses](https://raw.githubusercontent.com/czayas-0314/Badger_Launcher_Downloads/main/docs/images/hub-0.4.0-details-macos.png)
 
 Read the description, confirm the release channel and **Requires** information, and enlarge a screenshot before choosing **Install**. The addresses shown in the Meerkat example are fictional.
 
 ### Read what changed
 
-![Hub 0.4.0 release-notes window on Mac showing Meerkat Envelope's current and older published release notes](https://raw.githubusercontent.com/czayas-0314/Badger-Downloads/main/docs/images/hub-0.4.0-notes-macos.png)
+![Hub 0.4.0 release-notes window on Mac showing Meerkat Envelope's current and older published release notes](https://raw.githubusercontent.com/czayas-0314/Badger_Launcher_Downloads/main/docs/images/hub-0.4.0-notes-macos.png)
 
 Choose **Read release notes** in app details or **Release notes** from the app menu. Close the window to return to your library or app details.
 
@@ -100,7 +100,7 @@ Updates are designed to preserve libraries and settings stored separately from a
 
 ## Download integrity and release files
 
-Hub verifies the app catalog's publisher signature and downloaded app checksums. Its own update packages also use publisher signatures. For a manual download, you can compare your file with [SHA256SUMS](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.4.0/SHA256SUMS).
+Hub verifies the app catalog's publisher signature and downloaded app checksums. Its own update packages also use publisher signatures. For a manual download, you can compare your file with [SHA256SUMS](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.4.0/SHA256SUMS).
 
 <details>
 <summary><strong>Optional: verify your installer</strong></summary>
@@ -138,6 +138,6 @@ The release record reports **64 passing Mac tests** and **65 passing tests for e
 
 ## Help, feedback, and licenses
 
-If installation, updates, or an app fail, [open an issue](https://github.com/czayas-0314/Badger-Downloads/issues/new). Include the app and version, operating system, processor type, steps to reproduce, and exact error text. Remove private account details, names, and addresses from screenshots and sample files.
+If installation, updates, or an app fail, [open an issue](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new). Include the app and version, operating system, processor type, steps to reproduce, and exact error text. Remove private account details, names, and addresses from screenshots and sample files.
 
-Downloads are free. Each app has its own license; Meerkat Envelope is for personal, non-commercial use. Third-party components retain their own licenses. [Download Hub's notices archive](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-notices.zip) for dependency notices and required source material.
+Downloads are free. Each app has its own license; Meerkat Envelope is for personal, non-commercial use. Third-party components retain their own licenses. [Download Hub's notices archive](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.4.0/Badger-Hub-0.4.0-notices.zip) for dependency notices and required source material.

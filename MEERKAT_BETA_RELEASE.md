@@ -22,7 +22,7 @@ The header uses the mail carrier mascot. The compact illustrated switch selects 
 
 The Mac app and DMG are Developer ID signed with hardened runtime. They are not notarized. macOS may require a per-app security exception before first launch.
 
-The Windows installers and executables are unsigned. Windows may warn or block installation. Signing and notarization are planned for a later release. See [beta installation notes](https://github.com/czayas-0314/Badger-Downloads/blob/main/BETA.md) for platform guidance.
+The Windows installers and executables are unsigned. Windows may warn or block installation. Signing and notarization are planned for a later release. See [beta installation notes](https://github.com/czayas-0314/Badger_Launcher_Downloads/blob/main/BETA.md) for platform guidance.
 
 ## Testing limits
 
@@ -36,4 +36,4 @@ The preview installs separately from earlier Meerkat apps. It retains a separate
 
 Meerkat Envelope is licensed for personal, non-commercial use. The app includes its license and third-party notices. The notices archive attached to this release also includes required third-party source material. `SHA256SUMS` identifies the published files.
 
-Report issues at [Badger Downloads](https://github.com/czayas-0314/Badger-Downloads/issues). Include your operating system and app version, and remove private addresses from samples.
+Report issues at [Badger Downloads](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues). Include your operating system and app version, and remove private addresses from samples.

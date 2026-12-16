@@ -4,7 +4,7 @@
 
 Badger Hub runs on Mac and Windows. You can search the collection, compare screenshots and release information, install a compatible app, and check for updates without opening a separate download page for every app. Hub downloads and installation do not require a GitHub account or a Hub sign-in.
 
-[Download Hub](../README.md#download-hub) · [0.6.8 release](https://github.com/czayas-0314/Badger-Downloads/releases/tag/badger-hub-v0.6.8) · [Report a bug](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=feature_request.yml)
+[Download Hub](../README.md#download-hub) · [0.6.8 release](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/tag/badger-hub-v0.6.8) · [Report a bug](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=feature_request.yml)
 
 ## In this guide
 
@@ -24,13 +24,13 @@ The current Hub release is **0.6.8**.
 
 | Your computer | Installer |
 | --- | --- |
-| Apple silicon Mac — an Apple M-series chip | [Mac DMG](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-macos-aarch64.dmg) |
-| Windows with an Intel or AMD x64 processor | [Windows x64 setup EXE](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-windows-x86_64-setup.exe) |
-| Windows on ARM — including Snapdragon computers | [Windows ARM64 setup EXE](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-windows-aarch64-setup.exe) |
+| Apple silicon Mac — an Apple M-series chip | [Mac DMG](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-macos-aarch64.dmg) |
+| Windows with an Intel or AMD x64 processor | [Windows x64 setup EXE](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-windows-x86_64-setup.exe) |
+| Windows on ARM — including Snapdragon computers | [Windows ARM64 setup EXE](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-windows-aarch64-setup.exe) |
 
 On Mac, choose **Apple menu → About This Mac** and look for the chip. On Windows, open **Settings → System → About → System type**. Use ARM64 for an ARM-based processor and x64 for an x64-based processor.
 
-Hub 0.6.8 does not include an Intel Mac build. [Earlier Hub betas](https://github.com/czayas-0314/Badger-Downloads/releases?q=badger-hub) include Intel-compatible downloads, but have different features and signing status. Windows 11 is the current testing target. The Windows x64 package was tested through emulation on Windows ARM64; native Intel/AMD hardware acceptance is still outstanding.
+Hub 0.6.8 does not include an Intel Mac build. [Earlier Hub betas](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases?q=badger-hub) include Intel-compatible downloads, but have different features and signing status. Windows 11 is the current testing target. The Windows x64 package was tested through emulation on Windows ARM64; native Intel/AMD hardware acceptance is still outstanding.
 
 Internet access is needed to refresh the catalog, download apps, load online release history, and check for updates. Each app has its own operating-system requirements. Read **Requires** in its details before installing; for example, Meerkat Envelope 2.2.0 for Mac requires macOS 14 or later.
 
@@ -132,7 +132,7 @@ Updates are designed to preserve libraries and settings stored separately from a
 
 ## Verify a download
 
-This is optional. The release includes a [SHA256SUMS file](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.6.8/SHA256SUMS) listing the SHA-256 hash for each published installer and update file.
+This is optional. The release includes a [SHA256SUMS file](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.6.8/SHA256SUMS) listing the SHA-256 hash for each published installer and update file.
 
 On Mac, run this in Terminal after downloading the DMG:
 
@@ -163,9 +163,9 @@ Compare the full result with the matching filename in `SHA256SUMS`; letter case 
 
 ## Licenses and feedback
 
-Downloads are free, but each application has its own license. Meerkat Envelope is licensed for personal, non-commercial use. Read the license supplied with each app before use. Third-party components retain their own licenses; Hub's [notices archive](https://github.com/czayas-0314/Badger-Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-notices.zip) accompanies the release.
+Downloads are free, but each application has its own license. Meerkat Envelope is licensed for personal, non-commercial use. Read the license supplied with each app before use. Third-party components retain their own licenses; Hub's [notices archive](https://github.com/czayas-0314/Badger_Launcher_Downloads/releases/download/badger-hub-v0.6.8/Badger-Hub-0.6.8-notices.zip) accompanies the release.
 
-Use [Report a bug](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=bug_report.yml) for a bug or installation problem, or [Request a feature](https://github.com/czayas-0314/Badger-Downloads/issues/new?template=feature_request.yml) for a suggestion. The forms are public. Remove passwords, tokens, credentials, customer data, real names and addresses, account details, and unredacted logs and screenshots. Include:
+Use [Report a bug](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=bug_report.yml) for a bug or installation problem, or [Request a feature](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues/new?template=feature_request.yml) for a suggestion. The forms are public. Remove passwords, tokens, credentials, customer data, real names and addresses, account details, and unredacted logs and screenshots. Include:
 
 - App name and version, plus Hub version if relevant.
 - Operating system and processor type: Apple silicon, Windows ARM64, or Windows x64.

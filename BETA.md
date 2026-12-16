@@ -30,6 +30,6 @@ Badger Hub verifies its catalog signature and package checksums. Those checks do
 
 ## Feedback and licenses
 
-Report problems through [Badger Downloads Issues](https://github.com/czayas-0314/Badger-Downloads/issues). Include your platform and version, the steps taken, and what happened. Use fictional addresses in shared samples.
+Report problems through [Badger Downloads Issues](https://github.com/czayas-0314/Badger_Launcher_Downloads/issues). Include your platform and version, the steps taken, and what happened. Use fictional addresses in shared samples.
 
 Meerkat's personal-use license and third-party notices are included in the app. The release also includes a separate notices archive with the required third-party source material.
